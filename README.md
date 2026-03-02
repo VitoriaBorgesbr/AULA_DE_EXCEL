@@ -36,7 +36,6 @@ Minhas principais funções seriam:
 📌 Participar ativamente das atividades, promovendo interação e engajamento
 
 Meu papel seria unir organização e sensibilidade, garantindo que a experiência das crianças seja divertida, mas também educativa e significativa.
-
 Para garantir qualidade e bom funcionamento, eu aplicaria três tipos de controle fundamentais na gestão da empresa:
 
 Controle Preventivo
