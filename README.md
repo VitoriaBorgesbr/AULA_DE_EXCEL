@@ -4,23 +4,37 @@ A proposta da empresa é unir diversão, criatividade e segurança, oferecendo a
 O projeto inclui:
 
 📌 Planejamento estratégico da empresa
+
 📌 Missão, visão e valores
+
 📌 Estrutura organizacional
+
 📌 Proposta de serviços
+
 📌 Público-alvo
+
 📌 Identidade visual e divulgação
+
 📌 Planejamento financeiro básico
+
 Nosso objetivo é transformar momentos simples em memórias especiais, sempre com responsabilidade, carinho e profissionalismo.
 
 O que eu faria na empresa
 Como responsável pela empresa de recreação infantil, eu atuaria diretamente no planejamento, organização e execução das atividades, garantindo que cada evento seja conduzido com responsabilidade, criatividade e atenção aos detalhes.
 Minhas principais funções seriam:
+
 📌 Planejar e organizar as atividades recreativas de acordo com a faixa etária das crianças
+
 📌 Coordenar a equipe de monitores e orientar sobre postura, segurança e dinâmica das brincadeiras
+
 📌 Garantir um ambiente seguro, acolhedor e inclusivo
+
 📌 Manter contato direto com clientes, entendendo suas expectativas e personalizando cada evento
+
 📌 Supervisionar materiais, cronogramas e logística dos eventos
+
 📌 Participar ativamente das atividades, promovendo interação e engajamento
+
 Meu papel seria unir organização e sensibilidade, garantindo que a experiência das crianças seja divertida, mas também educativa e significativa.
 
 Para garantir qualidade e bom funcionamento, eu aplicaria três tipos de controle fundamentais na gestão da empresa:
