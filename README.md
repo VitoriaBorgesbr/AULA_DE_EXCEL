@@ -2,6 +2,7 @@ Empresa de Recreação Infantil
 Este repositório apresenta o projeto de uma empresa de recreação infantil voltada para proporcionar experiências lúdicas, educativas e inesquecíveis para crianças em festas, eventos e espaços escolares. 
 A proposta da empresa é unir diversão, criatividade e segurança, oferecendo atividades interativas que estimulam o desenvolvimento social, emocional e motor das crianças. Entre os serviços estão: brincadeiras dirigidas, oficinas criativas, dinâmicas em grupo, pintura facial, jogos cooperativos e organização de eventos temáticos.
 O projeto inclui:
+
 📌 Planejamento estratégico da empresa
 📌 Missão, visão e valores
 📌 Estrutura organizacional
